@@ -1,0 +1,311 @@
+    /* Quote section */
+    .quote {
+      max-width: 800px;
+      text-align: center;
+      font-size: 1rem;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+
+    .quote .highlight {
+      color: #a855f7;
+      font-weight: 600;
+    }
+
+    .main-container {
+      display: flex;
+      flex-direction: column;
+      /* Stack elements one below the other */
+      align-items: center;
+      /* Center them horizontally */
+      position: relative;
+      /* width: 600px; 
+  height: 600px;  */
+    }
+
+    /* --- The 'P' Logo --- */
+    .p-logo {
+      position: relative;
+      top: 334px;
+      left: 5%;
+      transform: translate(-50%, -50%);
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background-color: #6d28d9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /* Main purple glow */
+      box-shadow:
+        0 0 15px #a855f7,
+        0 0 60px #a855f7,
+        0 0 100px #a855f7;
+      z-index: 10;
+    }
+
+    .p-logo span {
+      font-size: 3rem;
+      font-weight: bold;
+      color: #fff;
+      /* White inner text glow */
+      text-shadow: 0 0 10px #fff, 0 0 20px #a855f7;
+    }
+    /* tablet */
+
+        /* Smaller devices */
+        @media (max-width: 1440px) {
+          .p-logo {
+            position: relative;
+            top: 324px;
+            left: 6%;
+            transform: translate(-50%, -50%);
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background-color: #6d28d9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Main purple glow */
+            /* box-shadow:
+              0 0 15px #a855f7,
+              0 0 60px #a855f7,
+              0 0 100px #a855f7; */
+              box-shadow:
+  0 0 10px rgba(168, 85, 247, 0.8),
+  0 0 25px rgba(168, 85, 247, 0.4);
+
+            z-index: 10;
+          }
+    
+          .p-logo span {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #fff;
+            /* White inner text glow */
+            text-shadow: 0 0 10px #fff, 0 0 20px #a855f7;
+          }
+        }
+
+    /* Smaller devices */
+    @media (max-width: 768px) {
+      .p-logo {
+        position: relative;
+        top: 304px;
+        left: 11%;
+        transform: translate(-50%, -50%);
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        background-color: #6d28d9;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* Main purple glow */
+        box-shadow:
+          0 0 15px #a855f7,
+          0 0 60px #a855f7,
+          0 0 100px #a855f7;
+        z-index: 10;
+      }
+
+      .p-logo span {
+        font-size: 2rem;
+        font-weight: bold;
+        color: #fff;
+        /* White inner text glow */
+        text-shadow: 0 0 10px #fff, 0 0 20px #a855f7;
+      }
+
+
+    }
+
+
+
+    /* --- Top Icon Set (Curved) --- */
+    .top-icons-set {
+      position: absolute;
+      top: 15%;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      justify-content: center;
+    }
+
+    .icon-item {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin: 0 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #1f0035;
+      border: 1px solid #a855f7;
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: bold;
+      box-shadow: 0 0 15px rgba(168, 85, 247, 0.6);
+      transform: translateY(var(--ty));
+      transition: transform 0.3s ease;
+      /* position: relative;  */
+      z-index: 10;    
+    }
+
+    
+
+    /* Apply the curve to the top icons using translateY */
+
+    /* .top-icons-set .icon-item:nth-child(1) {
+      transform: translateY(15px);
+    }
+
+    .top-icons-set .icon-item:nth-child(7) {
+      transform: translateY(15px);
+    }
+
+    .top-icons-set .icon-item:nth-child(2) {
+      transform: translateY(5px);
+    }
+
+    .top-icons-set .icon-item:nth-child(6) {
+      transform: translateY(5px);
+    } */
+
+    .top-icons-set .icon-item:nth-child(1),
+.top-icons-set .icon-item:nth-child(7) { --ty: 15px; }
+.top-icons-set .icon-item:nth-child(2),
+.top-icons-set .icon-item:nth-child(6) { --ty: 5px; }
+
+.icon-item:hover {
+  transform: translateY(var(--ty)) scale(1.2);
+  box-shadow: 0 0 20px #a855f7, 0 0 30px #9333ea;
+}
+
+
+    /* --- Orbit Rings --- */
+    .orbit-container {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .orbit {
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid rgba(168, 85, 247, 0.4);
+      /* Glow for the orbit rings */
+      box-shadow: 0 0 5px rgba(168, 85, 247, 0.5);
+      transform: translate(-50%, -50%);
+      /* Centering trick */
+    }
+
+    .orbit-inner {
+      width: 520px;
+      height: 120px;
+      top: 280px;
+    }
+
+    .orbit-outer {
+      width: 700px;
+      height: 118px;
+      top: 280px;
+    }
+
+    @media (max-width: 768px) {
+      .orbit {
+        position: absolute;
+        border-radius: 50%;
+        border: 1px solid rgba(168, 85, 247, 0.4);
+        /* Glow for the orbit rings */
+        box-shadow: 0 0 5px rgba(168, 85, 247, 0.5);
+        transform: translate(-50%, -50%);
+        /* Centering trick */
+      }
+
+      .orbit-inner {
+        width: 314px;
+        height: 118px;
+        top: 280px;
+      }
+
+      .orbit-outer {
+        width: 406px;
+        height: 116px;
+        top: 280px;
+      }
+    }
+
+    /* --- SVG Connecting Lines --- */
+    .connection-lines {
+      position: absolute;
+      top: 10%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 500px;
+      height: 300px;
+      overflow: visible;
+      /* z-index: 5; */
+    }
+
+    .connection-lines path {
+      fill: none;
+      stroke: #a855f7;
+      /* The purple line color */
+      stroke-width: 1px;
+      /* Line glow */
+      filter: drop-shadow(0 0 2px #a855f7) drop-shadow(0 0 5px rgba(168, 85, 247, 0.7));
+    }
+
+    /* Adjusting the SVG path data for a funnel shape */
+    #line1 {
+      d: path("M 150 50 Q 200 150 250 250");
+    }
+
+    #line2 {
+      d: path("M 200 50 Q 225 150 250 250");
+    }
+
+    #line3 {
+      d: path("M 250 50 L 250 250");
+    }
+
+    /* Straight line in the middle */
+    #line4 {
+      d: path("M 300 50 Q 275 150 250 250");
+    }
+
+    #line5 {
+      d: path("M 350 50 Q 300 150 250 250");
+    }
+
+    /* Added more lines to match the image */
+    #line6 {
+      d: path("M 100 60 Q 180 180 250 250");
+    }
+
+    #line7 {
+      d: path("M 400 60 Q 320 180 250 250");
+    }
+
+    /* Skill icons */
+    .icon {
+      /* position: absolute; */
+      /* width: 60px;
+      height: 60px; */
+      border-radius: 50%;
+      background: #1f0035;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 0 15px rgba(168, 85, 247, 0.6);
+      transition: transform 0.3s ease;
+    }
+
+    .icon-item img {
+      width: 60%;
+      height: 60%;
+      object-fit: contain;
+    }

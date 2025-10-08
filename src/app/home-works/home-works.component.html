@@ -1,0 +1,43 @@
+<div class="container">
+    <section class="projects-section">
+        <h1>Featured Projects</h1>
+    
+        <div class="project-item">
+            <div class="project-details">
+                <span class="tag">Featured Project</span>
+                <h2>NFT Website and Art</h2>
+                <p>I built a website dedicated to a special NFT collection, like those cool Bored Apes! It was a journey to make it user-friendly and secure. Now, anyone can check out these unique digital creations in one place. Explore the awesomeness of the NFT world right from your screen!</p>
+                <button class="view-btn" (click)="viewImage('../../assets/layouts/images/dummy1.png')">View</button>
+            </div>
+            <div class="project-image-container">
+                <img src="../../assets/layouts/images/dummy1.png" alt="NFT Website Screenshot" class="project-image small-preview-img">
+            </div>
+        </div>
+    
+        <div class="project-item reversed">
+            <div class="project-details">
+                <span class="tag">Featured Project</span>
+                <h2>E-commerce Website</h2>
+                <p>I created a clean and user-friendly UI for a website. Experience straightforward navigation with a a touch of minimalist design. Explore simplicity in every click!</p>
+                <button class="view-btn" (click)="viewImage('../../assets/layouts/images/dummy2.png')">View</button>
+            </div>
+            <div class="project-image-container">
+                <img src="../../assets/layouts/images/dummy2.png" alt="E-commerce Website Screenshot" class="project-image small-preview-img">
+            </div>
+        </div>
+    </section> 
+    <div class="view-all">
+        <a href="#">View All</a>
+      </div>
+    <div class="modal"  *ngIf="selectedImage" (click)="closeModal()">
+        <span class="close" (click)="closeModal()">&times;</span>
+        <img class="modal-content" [src]="selectedImage" />
+      </div>
+      
+</div>
+
+
+
+
+
+

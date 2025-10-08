@@ -1,0 +1,317 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #110f1F, #000);
+  color: #fff;
+  line-height: 1.6;
+  min-height: 100vh;
+  /* ensures full screen height */
+  margin: 0;
+  /* remove default margin */
+
+  /* Responsive width */
+  width: 100%;
+  max-width: 100%;
+  /* prevent horizontal scrolling */
+  overflow-x: hidden;
+  /* hide unwanted horizontal overflow */
+  box-sizing: border-box;
+  /* padding: 0 15px; */
+  /* small padding for mobile */
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #20002c;
+  color: #fff;
+
+
+  margin: 0;
+  border: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+
+/* Mobile view fix */
+@media (max-width: 768px) {
+  header {
+    /* flex-direction: column;   stack logo + nav vertically */
+    /* align-items: flex-start;  align them to the left */
+    padding: 15px 20px;
+    min-width: 100%; /* Minimum width */
+  }
+
+  nav ul {
+    flex-direction: column;
+    /* menu links vertical */
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: #ffd700;
+  align-items: flex-start;
+  /* align them to the left */
+}
+
+/* Links */
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffd700;
+}
+
+/* Hamburger hidden on desktop */
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  align-items: flex-end;
+  /* align them to the left */
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 768px) {
+  nav ul {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+    background: #20002c;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    display: none;
+    /* hidden by default */
+  }
+
+  nav ul.show {
+    display: flex;
+    /* show when active */
+  }
+
+  .hamburger {
+    display: block;
+    /* show hamburger on mobile */
+    align-items: flex-end;
+    /* align them to the left */
+  }
+}
+
+
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+}
+
+.intro-text {
+  max-width: 600px;
+}
+
+.hello {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.highlight {
+  color: #ff3399;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 32px;
+  margin: 20px 0;
+}
+
+.big {
+  font-weight: 700;
+}
+
+.cover {
+  color: #cc33ff;
+  font-style: italic;
+}
+
+.buttons {
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-right: 15px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.resume {
+  background: #ff3399;
+  color: #fff;
+}
+
+.cv {
+  background: #fff;
+  color: #20002c;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* .hero-img img {
+  width: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #52006a, transparent);
+  padding: 15px;
+  object-fit: contain;
+  text-shadow: 0 0 10px #fff, 0 0 20px #a855f7;
+}
+
+.hero-img  {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 0;
+  background: radial-gradient(circle, #6d28d9, transparent);
+  padding: 15px;
+  display: flex;
+  position: relative;
+  box-shadow: 0 0 15px #a855f7, 0 0 60px #a855f7, 0 0 100px #a855f7;
+} */
+
+.hero-img {
+  width: 220px;
+  height: 220px;
+  /* border-radius: 50%; Keep it a circle */
+  border: 0;
+  
+  background: radial-gradient(circle at center, 
+    #3c1669 0%, /* Darker center */
+    #6d28d9 40%, /* The main bright purple circle color */
+    transparent 70% /* Fade to transparent quickly, leaving a soft edge */
+  ); 
+  
+  padding: 15px; /* Creates the space between the image and the background/glow */
+  display: flex;
+  justify-content: center; 
+  align-items: center;   
+  position: relative;
+  
+  /* 2. The Box Shadow: Keep this strong outer glow to complete the effect. */
+  /* box-shadow: 0 0 10px #a855f7, 
+              0 0 30px #a855f7, 
+              0 0 60px #a855f7;  */
+}
+
+.hero-img img {
+  /* These ensure the image fits well within the padded circle area */
+  width: 100%; 
+  height: 100%;
+  object-fit: contain; 
+  border-radius: 50%; 
+}
+
+@media (max-width: 768px) {
+  .hero-img {
+    padding-left: 0.813rem; /* 17px ≈ 1.0625rem */
+  }
+}
+
+/* About Section */
+.about {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.freelancer {
+  color: #00ff88;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.freelancer:hover {
+  text-decoration: underline;
+}
+
+/* Scroll Top */
+.scroll-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #fff;
+  color: #20002c;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+
+.my-box {
+  padding-left: 4rem; /* default for desktop/tablet */
+  padding-right: 0rem; /* default for desktop/tablet */
+}
+
+/* For smaller screens (mobile) */
+@media (max-width: 768px) {
+  .my-box {
+    padding-left: 1.0625rem; /* 17px ≈ 1.0625rem */
+  }
+}
+.usrcontainer {
+  display: grid;
+  place-items: center;
+  /* shorthand for justify-content + align-items */
+}
+
+.centeritem {
+  place-items: center;
+  /* shorthand for justify-content + align-items */
+}
+
+.div-pro{
+  width: 100%;
+  height: 500px;
+}
